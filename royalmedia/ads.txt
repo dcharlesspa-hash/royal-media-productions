@@ -1,0 +1,4 @@
+# ads.txt — Royal Media Productions
+# This file will be updated with Adipolo's publisher line once MCM onboarding is complete
+# Format: domain, publisher-id, DIRECT or RESELLER, [certification-id]
+# Contact dcharlesspa@gmail.com for advertising inquiries
